@@ -1,27 +1,27 @@
 [
   {
     "title": {
-      "pl": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-      "fr": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-      "ru": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-      "es": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
       "uk": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-      "de": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-      "tr": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+      "it": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+      "pl": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+      "es": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+      "fr": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
       "en": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
-      "it": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots"
+      "ru": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+      "de": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots",
+      "tr": "AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots"
     },
     "date": "2026-12-22",
     "excerpt": {
-      "pl": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "fr": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "ru": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "es": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "uk": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "de": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "tr": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "en": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.",
-      "it": "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler."
+      "uk": "У суперечці щодо розгляду заявки на заборону AfD Фрідріх Мерц бере участь у переважній більшості прем’єр-міністрів штатів. Він блокує її пропозицію - за допомогою...",
+      "it": "Nella disputa sull'esame di una richiesta di divieto dell'AfD, Friedrich Merz se la prende con la stragrande maggioranza dei primi ministri dei Länder. Lui blocca il suo suggerimento - con un...",
+      "pl": "W sporze o rozpatrzenie wniosku o zakaz AfD Friedrich Merz walczy ze zdecydowaną większością premierów krajów związkowych. Blokuje jej sugestię - za pomocą...",
+      "es": "En el debate sobre el examen de una solicitud de prohibición de AfD, Friedrich Merz se enfrenta a la gran mayoría de los primeros ministros estatales. Él bloquea su sugerencia - con un...",
+      "fr": "Dans le conflit autour de l'examen d'une demande d'interdiction de l'AfD, Friedrich Merz s'en prend à la grande majorité des Premiers ministres des Länder. Il bloque sa suggestion - avec un...",
+      "en": "In the dispute over the examination of an AfD ban application, Friedrich Merz is taking on the vast majority of the state prime ministers. He blocks her suggestion - with a...",
+      "ru": "В споре по поводу рассмотрения заявления АдГ о запрете Фридрих Мерц принимает на себя подавляющее большинство премьер-министров земель. Он блокирует ее предложение - с...",
+      "de": "Im Streit über die Prüfung eines AfD-Verbotsantrags legt sich Friedrich Merz mit der großen Mehrheit der Ministerpräsidenten der Länder an. Ihren Vorschlag blockt er ab – mit ei...",
+      "tr": "AfD'nin yasaklama başvurusunun incelenmesi konusundaki anlaşmazlıkta, Friedrich Merz eyalet başbakanlarının büyük çoğunluğunu üstleniyor. Onun önerisini engelliyor - bir..."
     },
     "sources": [
       {
@@ -31,6 +31,14 @@
       {
         "name": "Zeit Online (Archiv)",
         "url": "https://archive.ph/https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu"
+      },
+      {
+        "name": "Spiegel",
+        "url": "https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca#ref=rss"
+      },
+      {
+        "name": "Spiegel (Archiv)",
+        "url": "https://archive.ph/https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca#ref=rss"
       }
     ]
   },
@@ -87,27 +95,27 @@
   },
   {
     "title": {
-      "pl": "Polityka federalna: Procedura zakazu AfD: SPD z nową propozycją procedury",
-      "ru": "Федеральная политика: процедура запрета АдГ: СДПГ с новым предложением по процедуре",
-      "fr": "Politique fédérale : procédure d'interdiction de l'AfD : le SPD avec une nouvelle proposition de procédure",
-      "es": "Política federal: Procedimiento de prohibición de AfD: SPD con nueva propuesta para el procedimiento",
       "uk": "Федеральна політика: процедура заборони AfD: SPD з новою пропозицією щодо процедури",
-      "de": "Bundespolitik: AfD-Verbotsverfahren: SPD mit neuem Vorschlag zum Prozedere",
-      "tr": "Federal siyaset: AfD'nin yasaklanma prosedürü: SPD prosedüre ilişkin yeni teklifle",
+      "it": "Politica federale: procedura di divieto dell'AfD: SPD con una nuova proposta di procedura",
+      "pl": "Polityka federalna: Procedura zakazu AfD: SPD z nową propozycją procedury",
+      "es": "Política federal: Procedimiento de prohibición de AfD: SPD con nueva propuesta para el procedimiento",
+      "fr": "Politique fédérale : procédure d'interdiction de l'AfD : le SPD avec une nouvelle proposition de procédure",
       "en": "Federal politics: AfD ban procedure: SPD with new proposal for the procedure",
-      "it": "Politica federale: procedura di divieto dell'AfD: SPD con una nuova proposta di procedura"
+      "ru": "Федеральная политика: процедура запрета АдГ: СДПГ с новым предложением по процедуре",
+      "de": "Bundespolitik: AfD-Verbotsverfahren: SPD mit neuem Vorschlag zum Prozedere",
+      "tr": "Federal siyaset: AfD'nin yasaklanma prosedürü: SPD prosedüre ilişkin yeni teklifle"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Większość z 16 krajów zgodziła się zbadać, czy propozycja AfD zakazująca ma szansę powodzenia. Istnieją jednak kontrowersje dotyczące prawidłowego podejścia. Z SPD pochodzi...",
-      "ru": "Большинство из 16 стран согласились изучить, есть ли у предложения АдГ шанс на успех. Но существуют разногласия по поводу правильного подхода. От СДПГ исходит...",
-      "fr": "Une majorité des 16 pays ont convenu d’examiner si une proposition d’interdiction de l’AfD a des chances de succès. Mais il existe une controverse quant à la bonne approche. Du SPD vient...",
-      "es": "La mayoría de los 16 países han acordado examinar si una propuesta de prohibición de AfD tiene posibilidades de éxito. Pero existe controversia sobre el enfoque correcto. Del SPD viene...",
       "uk": "Більшість із 16 країн погодилися перевірити, чи має пропозиція щодо заборони AfD шанси на успіх. Але існують суперечки щодо правильного підходу. Від СДПН виходить...",
-      "de": "Eine Mehrheit der 16 Länder hat zugestimmt, zu prüfen, ob ein AfD-Verbotsantrag Aussicht auf Erfolg hat. Doch um die richtige Vorgehensweise gibt es Streit. Aus der SPD kommt nu...",
-      "tr": "16 ülkenin çoğunluğu AfD'nin yasaklanması önerisinin başarı şansının olup olmadığını incelemeyi kabul etti. Ancak doğru yaklaşım konusunda tartışmalar var. SPD'den geliyor...",
+      "it": "La maggioranza dei 16 paesi ha concordato di esaminare se una proposta di divieto dell’AfD abbia possibilità di successo. Ma c’è controversia sull’approccio corretto. Dall'SPD arriva...",
+      "pl": "Większość z 16 krajów zgodziła się zbadać, czy propozycja AfD zakazująca ma szansę powodzenia. Istnieją jednak kontrowersje dotyczące prawidłowego podejścia. Z SPD pochodzi...",
+      "es": "La mayoría de los 16 países han acordado examinar si una propuesta de prohibición de AfD tiene posibilidades de éxito. Pero existe controversia sobre el enfoque correcto. Del SPD viene...",
+      "fr": "Une majorité des 16 pays ont convenu d’examiner si une proposition d’interdiction de l’AfD a des chances de succès. Mais il existe une controverse quant à la bonne approche. Du SPD vient...",
       "en": "A majority of the 16 countries have agreed to examine whether an AfD ban proposal has a chance of success. But there is controversy about the correct approach. From the SPD comes...",
-      "it": "La maggioranza dei 16 paesi ha concordato di esaminare se una proposta di divieto dell’AfD abbia possibilità di successo. Ma c’è controversia sull’approccio corretto. Dall'SPD arriva..."
+      "ru": "Большинство из 16 стран согласились изучить, есть ли у предложения АдГ шанс на успех. Но существуют разногласия по поводу правильного подхода. От СДПГ исходит...",
+      "de": "Eine Mehrheit der 16 Länder hat zugestimmt, zu prüfen, ob ein AfD-Verbotsantrag Aussicht auf Erfolg hat. Doch um die richtige Vorgehensweise gibt es Streit. Aus der SPD kommt nu...",
+      "tr": "16 ülkenin çoğunluğu AfD'nin yasaklanması önerisinin başarı şansının olup olmadığını incelemeyi kabul etti. Ancak doğru yaklaşım konusunda tartışmalar var. SPD'den geliyor..."
     },
     "sources": [
       {
@@ -130,27 +138,27 @@
   },
   {
     "title": {
-      "pl": "SPD za kompromisowym rozwiązaniem w sprawie przeglądu zakazu AfD",
-      "ru": "СДПГ предлагает компромиссное решение в пересмотре запрета АдГ",
-      "fr": "Le SPD propose une solution de compromis lors de l'examen de l'interdiction de l'AfD",
-      "es": "El SPD busca una solución de compromiso en la revisión de la prohibición de AfD",
       "uk": "SPD за компромісне рішення щодо перегляду заборони AfD",
-      "de": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
-      "tr": "AfD yasağı incelemesinde uzlaşma çözümü için SPD",
+      "it": "SPD per una soluzione di compromesso nella revisione del divieto dell'AfD",
+      "pl": "SPD za kompromisowym rozwiązaniem w sprawie przeglądu zakazu AfD",
+      "es": "El SPD busca una solución de compromiso en la revisión de la prohibición de AfD",
+      "fr": "Le SPD propose une solution de compromis lors de l'examen de l'interdiction de l'AfD",
       "en": "SPD for compromise solution in AfD ban review",
-      "it": "SPD per una soluzione di compromesso nella revisione del divieto dell'AfD"
+      "ru": "СДПГ предлагает компромиссное решение в пересмотре запрета АдГ",
+      "de": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
+      "tr": "AfD yasağı incelemesinde uzlaşma çözümü için SPD"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Minister spraw wewnętrznych Dobrindt odrzuca powołanie federalnej grupy roboczej, której Rada Federalna wezwała do zbadania procedury zakazu AfD. SPD nalega na ich nominację – przynieście...",
-      "ru": "Министр внутренних дел Добриндт отвергает создание рабочей группы федерального уровня, созданной Федеральным советом для изучения процедуры запрета АдГ. СДПГ настаивает на их назначении - приведите...",
-      "fr": "Le ministre de l'Intérieur Dobrindt rejette la création d'un groupe de travail fédéral-Länder convoqué par le Conseil fédéral pour examiner une procédure d'interdiction de l'AfD. Le SPD insiste sur leur nomination - apportez...",
-      "es": "El ministro del Interior, Dobrindt, rechaza la creación de un grupo de trabajo federal-estatal convocado por el Consejo Federal para examinar un procedimiento de prohibición del AfD. El SPD insiste en su nombramiento: traer...",
       "uk": "Міністр внутрішніх справ Добріндт відхиляє федеральну робочу групу, скликану Федеральною радою для вивчення процедури заборони AfD. СДПН наполягає на їх призначенні - принесіть...",
-      "de": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bring...",
-      "tr": "İçişleri Bakanı Dobrindt, Federal Konsey tarafından AfD'nin yasaklanması prosedürünü incelemek üzere çağrılan federal eyalet çalışma grubunu reddetti. SPD onların atanmasında ısrar ediyor...",
+      "it": "Il ministro dell'Interno Dobrindt respinge un gruppo di lavoro federale incaricato dal Consiglio federale di esaminare una procedura di divieto dell'AfD. L'SPD insiste per la loro nomina: portate...",
+      "pl": "Minister spraw wewnętrznych Dobrindt odrzuca powołanie federalnej grupy roboczej, której Rada Federalna wezwała do zbadania procedury zakazu AfD. SPD nalega na ich nominację – przynieście...",
+      "es": "El ministro del Interior, Dobrindt, rechaza la creación de un grupo de trabajo federal-estatal convocado por el Consejo Federal para examinar un procedimiento de prohibición del AfD. El SPD insiste en su nombramiento: traer...",
+      "fr": "Le ministre de l'Intérieur Dobrindt rejette la création d'un groupe de travail fédéral-Länder convoqué par le Conseil fédéral pour examiner une procédure d'interdiction de l'AfD. Le SPD insiste sur leur nomination - apportez...",
       "en": "Interior Minister Dobrindt rejects a federal-state working group called for by the Federal Council to examine an AfD ban procedure. The SPD insists on their appointment - bring...",
-      "it": "Il ministro dell'Interno Dobrindt respinge un gruppo di lavoro federale incaricato dal Consiglio federale di esaminare una procedura di divieto dell'AfD. L'SPD insiste per la loro nomina: portate..."
+      "ru": "Министр внутренних дел Добриндт отвергает создание рабочей группы федерального уровня, созданной Федеральным советом для изучения процедуры запрета АдГ. СДПГ настаивает на их назначении - приведите...",
+      "de": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bring...",
+      "tr": "İçişleri Bakanı Dobrindt, Federal Konsey tarafından AfD'nin yasaklanması prosedürünü incelemek üzere çağrılan federal eyalet çalışma grubunu reddetti. SPD onların atanmasında ısrar ediyor..."
     },
     "sources": [
       {
@@ -196,27 +204,27 @@
   },
   {
     "title": {
-      "pl": "Podcast: „Do rzeczy”: Kiedy Rada Federalna i Minister Spraw Wewnętrznych spierają się, czy AfD jest szczęśliwa?",
-      "ru": "Подкаст: «К делу»: Когда Федеральный совет и министр внутренних дел спорят, счастлива ли АдГ?",
-      "fr": "Podcast : « À l’essentiel » : lorsque le Conseil fédéral et le ministre de l’Intérieur se disputent, l’AfD est-elle contente ?",
-      "es": "Podcast: “Al grano”: Cuando el Consejo Federal y el Ministro del Interior discuten, ¿está contenta la AfD?",
       "uk": "Подкаст: «До справи»: коли Федеральна рада та міністр внутрішніх справ сперечаються, чи щаслива AfD?",
-      "de": "Podcast: „Auf den Punkt“: Wenn Bundesrat und Innenminister sich streiten, freut sich die AfD?",
-      "tr": "Podcast: “Doğru noktaya”: Federal Konsey ve İçişleri Bakanı tartıştığında AfD mutlu mu?",
+      "it": "Podcast: \"Al punto\": quando il Consiglio federale e il ministro dell'Interno discutono, l'AfD è contenta?",
+      "pl": "Podcast: „Do rzeczy”: Kiedy Rada Federalna i Minister Spraw Wewnętrznych spierają się, czy AfD jest szczęśliwa?",
+      "es": "Podcast: “Al grano”: Cuando el Consejo Federal y el Ministro del Interior discuten, ¿está contenta la AfD?",
+      "fr": "Podcast : « À l’essentiel » : lorsque le Conseil fédéral et le ministre de l’Intérieur se disputent, l’AfD est-elle contente ?",
       "en": "Podcast: “To the point”: When the Federal Council and the Interior Minister argue, is the AfD happy?",
-      "it": "Podcast: \"Al punto\": quando il Consiglio federale e il ministro dell'Interno discutono, l'AfD è contenta?"
+      "ru": "Подкаст: «К делу»: Когда Федеральный совет и министр внутренних дел спорят, счастлива ли АдГ?",
+      "de": "Podcast: „Auf den Punkt“: Wenn Bundesrat und Innenminister sich streiten, freut sich die AfD?",
+      "tr": "Podcast: “Doğru noktaya”: Federal Konsey ve İçişleri Bakanı tartıştığında AfD mutlu mu?"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Minister spraw wewnętrznych Dobrindt chce powołać nowy skład sędziowski do postępowania w sprawie zakazu AfD. Dlaczego to nie jest dobry pomysł.",
-      "ru": "Министр внутренних дел Добриндт хочет создать новую судейскую коллегию для рассмотрения дела о запрете АдГ. Почему это не очень хорошая идея.",
-      "fr": "Le ministre de l'Intérieur Dobrindt souhaite constituer un nouveau collège de juges pour la procédure d'interdiction de l'AfD. Pourquoi ce n'est pas une bonne idée.",
-      "es": "El ministro del Interior, Dobrindt, quiere crear un nuevo tribunal para el proceso de prohibición de AfD. Por qué esa no es una buena idea.",
       "uk": "Міністр внутрішніх справ Добріндт хоче створити нову колегію суддів для провадження щодо заборони AfD. Чому це не гарна ідея.",
-      "de": "Innenminister Dobrindt will ein neues Richtergremium für das AfD-Verbotsverfahren einrichten. Warum das keine gute Idee ist.",
-      "tr": "İçişleri Bakanı Dobrindt, AfD'nin yasaklanması davası için yeni bir hakimler heyeti kurmak istiyor. Neden bu iyi bir fikir değil?",
+      "it": "Il ministro degli Interni Dobrindt vuole istituire una nuova giuria per la procedura di divieto dell'AfD. Perché non è una buona idea.",
+      "pl": "Minister spraw wewnętrznych Dobrindt chce powołać nowy skład sędziowski do postępowania w sprawie zakazu AfD. Dlaczego to nie jest dobry pomysł.",
+      "es": "El ministro del Interior, Dobrindt, quiere crear un nuevo tribunal para el proceso de prohibición de AfD. Por qué esa no es una buena idea.",
+      "fr": "Le ministre de l'Intérieur Dobrindt souhaite constituer un nouveau collège de juges pour la procédure d'interdiction de l'AfD. Pourquoi ce n'est pas une bonne idée.",
       "en": "Interior Minister Dobrindt wants to set up a new panel of judges for the AfD ban proceedings. Why that's not a good idea.",
-      "it": "Il ministro degli Interni Dobrindt vuole istituire una nuova giuria per la procedura di divieto dell'AfD. Perché non è una buona idea."
+      "ru": "Министр внутренних дел Добриндт хочет создать новую судейскую коллегию для рассмотрения дела о запрете АдГ. Почему это не очень хорошая идея.",
+      "de": "Innenminister Dobrindt will ein neues Richtergremium für das AfD-Verbotsverfahren einrichten. Warum das keine gute Idee ist.",
+      "tr": "İçişleri Bakanı Dobrindt, AfD'nin yasaklanması davası için yeni bir hakimler heyeti kurmak istiyor. Neden bu iyi bir fikir değil?"
     },
     "sources": [
       {
@@ -231,27 +239,27 @@
   },
   {
     "title": {
-      "pl": "Wiadomość dnia: Spór o zakaz AfD, wyszukiwanie w „Zeit” było nielegalne, student udostępnił akta Epsteina",
-      "ru": "Новость дня: Спор по поводу запрета АдГ, обыск в «Цайте» незаконен, студент предоставил файлы Эпштейна",
-      "fr": "Actualité du jour : différend concernant l'interdiction de l'AfD, la recherche dans « Zeit » était illégale, un étudiant fournit des fichiers Epstein",
-      "es": "Noticias del día: Disputa sobre la prohibición de AfD, la búsqueda en \"Zeit\" era ilegal, un estudiante proporciona archivos de Epstein",
       "uk": "Новини дня: суперечка про заборону AfD, обшук у «Цайт» був незаконним, студент надав файли Епштейна",
-      "de": "News des Tages: Streit über AfD-Verbot, Durchsuchung bei »Zeit« war rechtswidrig, Student stellt Epstein-Akten",
-      "tr": "Günün haberi: AfD yasağı tartışması, \"Zeit\" araması yasa dışı, öğrenci Epstein dosyalarını sağlıyor",
+      "it": "Notizia del giorno: controversia sul divieto dell'AfD, la ricerca su \"Zeit\" era illegale, uno studente fornisce file Epstein",
+      "pl": "Wiadomość dnia: Spór o zakaz AfD, wyszukiwanie w „Zeit” było nielegalne, student udostępnił akta Epsteina",
+      "es": "Noticias del día: Disputa sobre la prohibición de AfD, la búsqueda en \"Zeit\" era ilegal, un estudiante proporciona archivos de Epstein",
+      "fr": "Actualité du jour : différend concernant l'interdiction de l'AfD, la recherche dans « Zeit » était illégale, un étudiant fournit des fichiers Epstein",
       "en": "News of the day: Dispute over AfD ban, search at “Zeit” was illegal, student provides Epstein files",
-      "it": "Notizia del giorno: controversia sul divieto dell'AfD, la ricerca su \"Zeit\" era illegale, uno studente fornisce file Epstein"
+      "ru": "Новость дня: Спор по поводу запрета АдГ, обыск в «Цайте» незаконен, студент предоставил файлы Эпштейна",
+      "de": "News des Tages: Streit über AfD-Verbot, Durchsuchung bei »Zeit« war rechtswidrig, Student stellt Epstein-Akten",
+      "tr": "Günün haberi: AfD yasağı tartışması, \"Zeit\" araması yasa dışı, öğrenci Epstein dosyalarını sağlıyor"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Koalicja jest podzielona w sprawie ewentualnej procedury zakazu AfD. Przeszukanie redakcji „Zeita” w związku z procesem blokowym było niezgodne z prawem. A student dostaje...",
-      "ru": "Коалиция разделена по поводу возможной процедуры запрета АдГ. Обыск в редакции «Цайта» из-за блокадного процесса был незаконным. И студент получает...",
-      "fr": "La coalition est divisée sur une éventuelle procédure d’interdiction de l’AfD. La perquisition de la rédaction du « Zeit » en raison du procès en bloc était illégale. Et un étudiant obtient...",
-      "es": "La coalición está dividida sobre un posible procedimiento de prohibición de AfD. El registro de la redacción de \"Zeit\" a causa del juicio en bloque fue ilegal. Y un estudiante obtiene...",
       "uk": "Коаліція розділена щодо можливої ​​процедури заборони AfD. Обшук у редакції «Цайт» через блок-суд був незаконним. І студент отримує...",
-      "de": "Die Koalition ist uneins über ein mögliches AfD-Verbotsverfahren. Die Durchsuchung in der »Zeit«-Redaktion wegen des Block-Prozesses war rechtswidrig. Und ein Student kriegt hin...",
-      "tr": "Koalisyon olası bir AfD yasağı prosedürü konusunda bölünmüş durumda. Blok yargılama nedeniyle “Zeit” yazı işleri bürosunun aranması hukuka aykırıydı. Ve bir öğrenci...",
+      "it": "La coalizione è divisa su una possibile procedura di divieto dell’AfD. La perquisizione della redazione della “Zeit” a causa del processo-blocco è stata illegale. E uno studente ottiene...",
+      "pl": "Koalicja jest podzielona w sprawie ewentualnej procedury zakazu AfD. Przeszukanie redakcji „Zeita” w związku z procesem blokowym było niezgodne z prawem. A student dostaje...",
+      "es": "La coalición está dividida sobre un posible procedimiento de prohibición de AfD. El registro de la redacción de \"Zeit\" a causa del juicio en bloque fue ilegal. Y un estudiante obtiene...",
+      "fr": "La coalition est divisée sur une éventuelle procédure d’interdiction de l’AfD. La perquisition de la rédaction du « Zeit » en raison du procès en bloc était illégale. Et un étudiant obtient...",
       "en": "The coalition is divided over a possible AfD ban procedure. The search of the “Zeit” editorial office because of the block trial was unlawful. And a student gets...",
-      "it": "La coalizione è divisa su una possibile procedura di divieto dell’AfD. La perquisizione della redazione della “Zeit” a causa del processo-blocco è stata illegale. E uno studente ottiene..."
+      "ru": "Коалиция разделена по поводу возможной процедуры запрета АдГ. Обыск в редакции «Цайта» из-за блокадного процесса был незаконным. И студент получает...",
+      "de": "Die Koalition ist uneins über ein mögliches AfD-Verbotsverfahren. Die Durchsuchung in der »Zeit«-Redaktion wegen des Block-Prozesses war rechtswidrig. Und ein Student kriegt hin...",
+      "tr": "Koalisyon olası bir AfD yasağı prosedürü konusunda bölünmüş durumda. Blok yargılama nedeniyle “Zeit” yazı işleri bürosunun aranması hukuka aykırıydı. Ve bir öğrenci..."
     },
     "sources": [
       {
@@ -270,27 +278,27 @@
   },
   {
     "title": {
-      "pl": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "ru": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "fr": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "es": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
       "uk": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "de": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "tr": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "it": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "pl": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "es": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "fr": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
       "en": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "it": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?"
+      "ru": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "de": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "tr": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
-      "ru": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
-      "fr": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
-      "es": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
       "uk": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
-      "de": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
-      "tr": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
+      "it": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
+      "pl": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
+      "es": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
+      "fr": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
       "en": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
-      "it": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ..."
+      "ru": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
+      "de": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ...",
+      "tr": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder ..."
     },
     "sources": [
       {
@@ -309,27 +317,27 @@
   },
   {
     "title": {
-      "pl": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
-      "ru": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
-      "fr": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
-      "es": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
       "uk": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
-      "de": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
-      "tr": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
+      "it": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
+      "pl": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
+      "es": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
+      "fr": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
       "en": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
-      "it": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt"
+      "ru": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
+      "de": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt",
+      "tr": "Dobrindt: Die Argumente gegen die Blockade der AfD-Verbotsprüfung widerlegt"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
-      "ru": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
-      "fr": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
-      "es": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
       "uk": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
-      "de": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
-      "tr": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
+      "it": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
+      "pl": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
+      "es": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
+      "fr": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
       "en": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
-      "it": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E..."
+      "ru": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
+      "de": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E...",
+      "tr": "Zwölf von 16 Bundesländern, regiert von der Linken bis zur CDU, haben im Bundesrat beschlossen, dass Bund und Länder gemeinsam prüfen, ob ein AfD-Verbotsverfahren Aussicht auf E..."
     },
     "sources": [
       {
@@ -340,27 +348,27 @@
   },
   {
     "title": {
-      "pl": "AfD: Co teraz stanie się z nową grupą testującą?",
-      "ru": "АдГ: Что теперь будет с новой группой тестирования?",
-      "fr": "AfD : Que va-t-il désormais arriver au nouveau groupe de test ?",
-      "es": "AfD: ¿Qué pasará ahora con el nuevo grupo de pruebas?",
       "uk": "AfD: Що тепер станеться з новою групою тестування?",
-      "de": "AfD: Was wird jetzt aus der neuen Prüf-AG?",
-      "tr": "AfD: Yeni test grubuna şimdi ne olacak?",
+      "it": "AfD: Cosa succederà adesso al nuovo gruppo di test?",
+      "pl": "AfD: Co teraz stanie się z nową grupą testującą?",
+      "es": "AfD: ¿Qué pasará ahora con el nuevo grupo de pruebas?",
+      "fr": "AfD : Que va-t-il désormais arriver au nouveau groupe de test ?",
       "en": "AfD: What will happen to the new testing group now?",
-      "it": "AfD: Cosa succederà adesso al nuovo gruppo di test?"
+      "ru": "АдГ: Что теперь будет с новой группой тестирования?",
+      "de": "AfD: Was wird jetzt aus der neuen Prüf-AG?",
+      "tr": "AfD: Yeni test grubuna şimdi ne olacak?"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Większość krajów związkowych chce, aby grupa robocza zbadała procedurę zakazu AfD. Minister spraw wewnętrznych Dobrindt nie przywiązuje do tego dużej wagi i polega na panelu sędziowskim. Najważniejsze...",
-      "ru": "Большинство федеральных земель хотят, чтобы рабочая группа изучила процедуру запрета АдГ. Министр внутренних дел Добриндт не особо об этом думает и полагается на судейскую коллегию. Самое важное...",
-      "fr": "La majorité des Länder souhaitent qu'un groupe de travail examine une procédure d'interdiction de l'AfD. Le ministre de l'Intérieur Dobrindt n'y accorde pas beaucoup d'importance et s'en remet à un collège de juges. Le plus important...",
-      "es": "La mayoría de los estados federados quieren que un grupo de trabajo examine un procedimiento de prohibición del AfD. El Ministro del Interior, Dobrindt, no le da mucha importancia y confía en un panel de jueces. Lo más importante...",
       "uk": "Більшість федеральних земель хочуть, щоб робоча група перевірила процедуру заборони AfD. Міністр внутрішніх справ Добріндт не дуже про це думає і покладається на колегію суддів. Найголовніше...",
-      "de": "Die Mehrheit der Bundesländer will eine Arbeitsgruppe, die ein AfD-Verbotsverfahren prüft. Innenminister Dobrindt hält davon wenig und setzt auf ein Richtergremium. Die wichtigs...",
-      "tr": "Federal eyaletlerin çoğunluğu bir çalışma grubunun AfD'nin yasaklanma prosedürünü incelemesini istiyor. İçişleri Bakanı Dobrindt bu konu üzerinde fazla düşünmüyor ve yargıçlardan oluşan bir heyete güveniyor. En önemlisi...",
+      "it": "La maggior parte dei Länder vuole che un gruppo di lavoro esamini la procedura di divieto dell’AfD. Il ministro dell'Interno Dobrindt non ci pensa molto e si affida a una giuria. Il più importante...",
+      "pl": "Większość krajów związkowych chce, aby grupa robocza zbadała procedurę zakazu AfD. Minister spraw wewnętrznych Dobrindt nie przywiązuje do tego dużej wagi i polega na panelu sędziowskim. Najważniejsze...",
+      "es": "La mayoría de los estados federados quieren que un grupo de trabajo examine un procedimiento de prohibición del AfD. El Ministro del Interior, Dobrindt, no le da mucha importancia y confía en un panel de jueces. Lo más importante...",
+      "fr": "La majorité des Länder souhaitent qu'un groupe de travail examine une procédure d'interdiction de l'AfD. Le ministre de l'Intérieur Dobrindt n'y accorde pas beaucoup d'importance et s'en remet à un collège de juges. Le plus important...",
       "en": "The majority of federal states want a working group to examine an AfD ban procedure. Interior Minister Dobrindt doesn't think much of it and is relying on a panel of judges. The most important...",
-      "it": "La maggior parte dei Länder vuole che un gruppo di lavoro esamini la procedura di divieto dell’AfD. Il ministro dell'Interno Dobrindt non ci pensa molto e si affida a una giuria. Il più importante..."
+      "ru": "Большинство федеральных земель хотят, чтобы рабочая группа изучила процедуру запрета АдГ. Министр внутренних дел Добриндт не особо об этом думает и полагается на судейскую коллегию. Самое важное...",
+      "de": "Die Mehrheit der Bundesländer will eine Arbeitsgruppe, die ein AfD-Verbotsverfahren prüft. Innenminister Dobrindt hält davon wenig und setzt auf ein Richtergremium. Die wichtigs...",
+      "tr": "Federal eyaletlerin çoğunluğu bir çalışma grubunun AfD'nin yasaklanma prosedürünü incelemesini istiyor. İçişleri Bakanı Dobrindt bu konu üzerinde fazla düşünmüyor ve yargıçlardan oluşan bir heyete güveniyor. En önemlisi..."
     },
     "sources": [
       {
@@ -375,27 +383,27 @@
   },
   {
     "title": {
-      "pl": "AfD w Saksonii-Anhalt: Ulricha Siegmunda nie odwiedzają gwiazdy muzyki",
-      "ru": "АдГ в Саксонии-Анхальт: Ульриха Зигмунда не посещают звездные певцы",
-      "fr": "AfD en Saxe-Anhalt : Ulrich Siegmund ne reçoit pas la visite des chanteurs vedettes",
-      "es": "AfD en Sajonia-Anhalt: Ulrich Siegmund no recibe la visita de los cantantes estrella",
       "uk": "AfD у Саксонії-Ангальт: Ульріх Зігмунд не приймає зіркових співаків",
-      "de": "AfD in Sachsen-Anhalt: Ulrich Siegmund bekommt keinen Besuch von den Sternsingern",
-      "tr": "Saksonya-Anhalt'ta AfD: Ulrich Siegmund, yıldız şarkıcılardan ziyaret almıyor",
+      "it": "AfD in Sassonia-Anhalt: Ulrich Siegmund non riceve la visita dei cantanti famosi",
+      "pl": "AfD w Saksonii-Anhalt: Ulricha Siegmunda nie odwiedzają gwiazdy muzyki",
+      "es": "AfD en Sajonia-Anhalt: Ulrich Siegmund no recibe la visita de los cantantes estrella",
+      "fr": "AfD en Saxe-Anhalt : Ulrich Siegmund ne reçoit pas la visite des chanteurs vedettes",
       "en": "AfD in Saxony-Anhalt: Ulrich Siegmund does not receive a visit from the star singers",
-      "it": "AfD in Sassonia-Anhalt: Ulrich Siegmund non riceve la visita dei cantanti famosi"
+      "ru": "АдГ в Саксонии-Анхальт: Ульриха Зигмунда не посещают звездные певцы",
+      "de": "AfD in Sachsen-Anhalt: Ulrich Siegmund bekommt keinen Besuch von den Sternsingern",
+      "tr": "Saksonya-Anhalt'ta AfD: Ulrich Siegmund, yıldız şarkıcılardan ziyaret almıyor"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "W tym roku Trzej Królowie nie zadzwonią do Kancelarii Stanu w Magdeburgu. Diecezja odwołała wizytę: etniczny nacjonalizm i chrześcijaństwo są...",
-      "ru": "В этом году «Три короля» не будут звонить в колокол Магдебургской государственной канцелярии. Епархия отменила визит: этнический национализм и христианство...",
-      "fr": "Cette année, les Rois Mages ne sonneront pas à la Chancellerie du Land de Magdebourg. Le diocèse a annulé la visite : le nationalisme ethnique et le christianisme sont...",
-      "es": "Los Reyes Magos no tocarán este año la campana en la Cancillería del Estado de Magdeburgo. La diócesis ha cancelado la visita: el nacionalismo étnico y el cristianismo son...",
       "uk": "Трьох Королів цього року не буде дзвонити в Магдебурзькій державній канцелярії. Єпархія скасувала візит: етнічний націоналізм і християнство – це...",
-      "de": "Die Heiligen Drei Könige werden in diesem Jahr nicht bei der Magdeburger Staatskanzlei klingeln. Das Bistum hat den Besuch abgesagt: Völkischer Nationalismus und Christentum sei...",
-      "tr": "Üç Kral bu yıl Magdeburg Eyaleti Şansölyeliği'nde zili çalmayacak. Piskoposluk ziyareti iptal etti: Etnik milliyetçilik ve Hıristiyanlık...",
+      "it": "Quest'anno i Re Magi non suoneranno la campana della Cancelleria di Stato di Magdeburgo. La diocesi ha annullato la visita: nazionalismo etnico e cristianesimo sono...",
+      "pl": "W tym roku Trzej Królowie nie zadzwonią do Kancelarii Stanu w Magdeburgu. Diecezja odwołała wizytę: etniczny nacjonalizm i chrześcijaństwo są...",
+      "es": "Los Reyes Magos no tocarán este año la campana en la Cancillería del Estado de Magdeburgo. La diócesis ha cancelado la visita: el nacionalismo étnico y el cristianismo son...",
+      "fr": "Cette année, les Rois Mages ne sonneront pas à la Chancellerie du Land de Magdebourg. Le diocèse a annulé la visite : le nationalisme ethnique et le christianisme sont...",
       "en": "The Three Kings will not ring the bell at the Magdeburg State Chancellery this year. The diocese has canceled the visit: ethnic nationalism and Christianity are...",
-      "it": "Quest'anno i Re Magi non suoneranno la campana della Cancelleria di Stato di Magdeburgo. La diocesi ha annullato la visita: nazionalismo etnico e cristianesimo sono..."
+      "ru": "В этом году «Три короля» не будут звонить в колокол Магдебургской государственной канцелярии. Епархия отменила визит: этнический национализм и христианство...",
+      "de": "Die Heiligen Drei Könige werden in diesem Jahr nicht bei der Magdeburger Staatskanzlei klingeln. Das Bistum hat den Besuch abgesagt: Völkischer Nationalismus und Christentum sei...",
+      "tr": "Üç Kral bu yıl Magdeburg Eyaleti Şansölyeliği'nde zili çalmayacak. Piskoposluk ziyareti iptal etti: Etnik milliyetçilik ve Hıristiyanlık..."
     },
     "sources": [
       {
@@ -410,27 +418,27 @@
   },
   {
     "title": {
-      "pl": "Zakaz AfD: Zawsze byłem przeciwny zakazowi AfD. Ale to było błędne",
-      "ru": "Запрет АдГ: Я всегда был против запрета АдГ. Но это было неправильно",
-      "fr": "Interdiction de l’AfD : j’ai toujours été contre une interdiction de l’AfD. Mais c'était faux",
-      "es": "Prohibición de AfD: Siempre estuve en contra de la prohibición de AfD. Pero eso estuvo mal",
       "uk": "Заборона AfD: Я завжди був проти заборони AfD. Але це було неправильно",
-      "de": "AfD-Verbot: Ich war immer gegen ein AfD-Verbot. Aber das war falsch",
-      "tr": "AfD yasağı: Ben her zaman AfD yasağına karşıydım. Ama bu yanlıştı",
+      "it": "Divieto dell'AfD: sono sempre stato contrario al divieto dell'AfD. Ma era sbagliato",
+      "pl": "Zakaz AfD: Zawsze byłem przeciwny zakazowi AfD. Ale to było błędne",
+      "es": "Prohibición de AfD: Siempre estuve en contra de la prohibición de AfD. Pero eso estuvo mal",
+      "fr": "Interdiction de l’AfD : j’ai toujours été contre une interdiction de l’AfD. Mais c'était faux",
       "en": "AfD ban: I was always against an AfD ban. But that was wrong",
-      "it": "Divieto dell'AfD: sono sempre stato contrario al divieto dell'AfD. Ma era sbagliato"
+      "ru": "Запрет АдГ: Я всегда был против запрета АдГ. Но это было неправильно",
+      "de": "AfD-Verbot: Ich war immer gegen ein AfD-Verbot. Aber das war falsch",
+      "tr": "AfD yasağı: Ben her zaman AfD yasağına karşıydım. Ama bu yanlıştı"
     },
     "date": "2026-12-21",
     "excerpt": {
-      "pl": "Ulrich Siegmund powołał trzech byłych neonazistów do rządu w Saksonii-Anhalt. Stanowisko naszego autora w sprawie zdelegalizowania AfD nagle to zmieniło.",
-      "ru": "Ульрих Зигмунд назначил трех бывших неонацистов в правительство Саксонии-Анхальт. Позиция нашего автора о запрете АдГ внезапно изменила ситуацию.",
-      "fr": "Ulrich Siegmund a nommé trois anciens néonazis au gouvernement de Saxe-Anhalt. La position de notre auteur sur l’interdiction de l’AfD a soudainement changé la donne.",
-      "es": "Ulrich Siegmund ha nombrado a tres ex neonazis para el gobierno de Sajonia-Anhalt. La postura de nuestro autor sobre la prohibición del AfD cambió repentinamente esta situación.",
       "uk": "Ульріх Зігмунд призначив трьох колишніх неонацистів до уряду землі Саксонія-Ангальт. Позиція нашого автора щодо заборони AfD раптово змінила це.",
-      "de": "Ulrich Siegmund hat in Sachsen-Anhalt drei ehemalige Neonazis in die Regierung berufen. Die Haltung unserer Autorin zu einem Verbot der AfD hat das schlagartig verändert.",
-      "tr": "Ulrich Siegmund, Saksonya-Anhalt'taki hükümete üç eski neo-Naziyi atadı. Yazarımızın AfD'nin yasaklanması konusundaki tutumu bunu bir anda değiştirdi.",
+      "it": "Ulrich Siegmund ha nominato tre ex neonazisti al governo della Sassonia-Anhalt. La posizione del nostro autore sulla messa al bando dell'AfD ha improvvisamente cambiato la situazione.",
+      "pl": "Ulrich Siegmund powołał trzech byłych neonazistów do rządu w Saksonii-Anhalt. Stanowisko naszego autora w sprawie zdelegalizowania AfD nagle to zmieniło.",
+      "es": "Ulrich Siegmund ha nombrado a tres ex neonazis para el gobierno de Sajonia-Anhalt. La postura de nuestro autor sobre la prohibición del AfD cambió repentinamente esta situación.",
+      "fr": "Ulrich Siegmund a nommé trois anciens néonazis au gouvernement de Saxe-Anhalt. La position de notre auteur sur l’interdiction de l’AfD a soudainement changé la donne.",
       "en": "Ulrich Siegmund has appointed three former neo-Nazis to the government in Saxony-Anhalt. Our author's stance on banning the AfD suddenly changed that.",
-      "it": "Ulrich Siegmund ha nominato tre ex neonazisti al governo della Sassonia-Anhalt. La posizione del nostro autore sulla messa al bando dell'AfD ha improvvisamente cambiato la situazione."
+      "ru": "Ульрих Зигмунд назначил трех бывших неонацистов в правительство Саксонии-Анхальт. Позиция нашего автора о запрете АдГ внезапно изменила ситуацию.",
+      "de": "Ulrich Siegmund hat in Sachsen-Anhalt drei ehemalige Neonazis in die Regierung berufen. Die Haltung unserer Autorin zu einem Verbot der AfD hat das schlagartig verändert.",
+      "tr": "Ulrich Siegmund, Saksonya-Anhalt'taki hükümete üç eski neo-Naziyi atadı. Yazarımızın AfD'nin yasaklanması konusundaki tutumu bunu bir anda değiştirdi."
     },
     "sources": [
       {
@@ -488,27 +496,27 @@
   },
   {
     "title": {
-      "pl": "Polityka federalna: Procedura zakazu AfD: Özdemir apeluje do rządów federalnych i stanowych",
-      "ru": "Федеральная политика: процедура запрета АдГ: Оздемир обращается к федеральному правительству и правительствам штатов",
-      "fr": "Politique fédérale : procédure d'interdiction de l'AfD : Özdemir fait appel au gouvernement fédéral et aux gouvernements des Länder",
-      "es": "Política federal: procedimiento de prohibición de AfD: Özdemir apela a los gobiernos federal y estatal",
       "uk": "Федеральна політика: Процедура заборони AfD: Оздемір звертається до федерального уряду та уряду штату",
-      "de": "Bundespolitik: AfD-Verbotsverfahren: Özdemir appelliert an Bund und Länder",
-      "tr": "Federal siyaset: AfD'nin yasaklanması prosedürü: Özdemir federal ve eyalet hükümetlerine çağrıda bulundu",
+      "it": "Politica federale: procedura di divieto dell'AfD: Özdemir fa appello ai governi federale e statale",
+      "pl": "Polityka federalna: Procedura zakazu AfD: Özdemir apeluje do rządów federalnych i stanowych",
+      "es": "Política federal: procedimiento de prohibición de AfD: Özdemir apela a los gobiernos federal y estatal",
+      "fr": "Politique fédérale : procédure d'interdiction de l'AfD : Özdemir fait appel au gouvernement fédéral et aux gouvernements des Länder",
       "en": "Federal politics: AfD ban procedure: Özdemir appeals to the federal and state governments",
-      "it": "Politica federale: procedura di divieto dell'AfD: Özdemir fa appello ai governi federale e statale"
+      "ru": "Федеральная политика: процедура запрета АдГ: Оздемир обращается к федеральному правительству и правительствам штатов",
+      "de": "Bundespolitik: AfD-Verbotsverfahren: Özdemir appelliert an Bund und Länder",
+      "tr": "Federal siyaset: AfD'nin yasaklanması prosedürü: Özdemir federal ve eyalet hükümetlerine çağrıda bulundu"
     },
     "date": "2026-12-20",
     "excerpt": {
-      "pl": "Dwanaście krajów posunęło się do przodu, Minister Spraw Wewnętrznych zwalnia. Teraz Cem Özdemir próbuje przekazać: Zielony uważa, że ​​obawy Dobrindta można rozwiązać. SPD także wzywa do wsparcia...",
-      "ru": "Двенадцать стран продвинулись вперед, министр внутренних дел замедляет ход. Теперь Джем Оздемир пытается донести: «Зеленые» считают, что проблемы Добриндта можно решить. СДПГ также призывает к поддержке...",
-      "fr": "Douze pays ont avancé, le ministère de l'Intérieur ralentit. Cem Özdemir essaie maintenant de faire comprendre : Les Verts pensent que les préoccupations de Dobrindt peuvent être résolues. Le SPD appelle également au soutien...",
-      "es": "Doce países han avanzado, el Ministro del Interior frena. Ahora Cem Özdemir intenta transmitir: Los Verdes creen que las preocupaciones de Dobrindt pueden resolverse. El SPD también pide apoyo...",
       "uk": "Дванадцять країн просунулися вперед, міністр внутрішніх справ сповільнюється. Тепер Джем Оздемір намагається донести: Зелені вважають, що проблеми Добріндта можна вирішити. СДПН також закликає підтримати...",
-      "de": "Zwölf Länder haben vorgespurt, der Innenminister bremst. Nun versucht Cem Özdemir zu vermitteln: Der Grüne hält Dobrindts Bedenken für lösbar. Auch die SPD fordert Unterstützung...",
-      "tr": "On iki ülke ilerledi, İçişleri Bakanı yavaşlıyor. Şimdi Cem Özdemir şunu anlatmaya çalışıyor: Yeşiller, Dobrindt'in kaygılarının çözülebileceğini düşünüyor. SPD de destek çağrısında bulunuyor...",
+      "it": "Dodici Paesi sono andati avanti, il ministro dell'Interno rallenta. Ora Cem Özdemir cerca di trasmettere: i Verdi pensano che le preoccupazioni di Dobrindt possano essere risolte. Anche la SPD chiede sostegno...",
+      "pl": "Dwanaście krajów posunęło się do przodu, Minister Spraw Wewnętrznych zwalnia. Teraz Cem Özdemir próbuje przekazać: Zielony uważa, że ​​obawy Dobrindta można rozwiązać. SPD także wzywa do wsparcia...",
+      "es": "Doce países han avanzado, el Ministro del Interior frena. Ahora Cem Özdemir intenta transmitir: Los Verdes creen que las preocupaciones de Dobrindt pueden resolverse. El SPD también pide apoyo...",
+      "fr": "Douze pays ont avancé, le ministère de l'Intérieur ralentit. Cem Özdemir essaie maintenant de faire comprendre : Les Verts pensent que les préoccupations de Dobrindt peuvent être résolues. Le SPD appelle également au soutien...",
       "en": "Twelve countries have moved forward, the Interior Minister is slowing down. Now Cem Özdemir is trying to convey: The Green thinks Dobrindt's concerns can be solved. The SPD also calls for support...",
-      "it": "Dodici Paesi sono andati avanti, il ministro dell'Interno rallenta. Ora Cem Özdemir cerca di trasmettere: i Verdi pensano che le preoccupazioni di Dobrindt possano essere risolte. Anche la SPD chiede sostegno..."
+      "ru": "Двенадцать стран продвинулись вперед, министр внутренних дел замедляет ход. Теперь Джем Оздемир пытается донести: «Зеленые» считают, что проблемы Добриндта можно решить. СДПГ также призывает к поддержке...",
+      "de": "Zwölf Länder haben vorgespurt, der Innenminister bremst. Nun versucht Cem Özdemir zu vermitteln: Der Grüne hält Dobrindts Bedenken für lösbar. Auch die SPD fordert Unterstützung...",
+      "tr": "On iki ülke ilerledi, İçişleri Bakanı yavaşlıyor. Şimdi Cem Özdemir şunu anlatmaya çalışıyor: Yeşiller, Dobrindt'in kaygılarının çözülebileceğini düşünüyor. SPD de destek çağrısında bulunuyor..."
     },
     "sources": [
       {
@@ -605,27 +613,27 @@
   },
   {
     "title": {
-      "pl": "Debata na temat zakazu AfD: Premier NRW Wüst nalega na porozumienie",
-      "ru": "Дебаты о запрете АдГ: премьер-министр СРВ Вюст призывает к соглашению",
-      "fr": "Débat sur l’interdiction de l’AfD : le Premier ministre de NRW, Wüst, appelle à un accord",
-      "es": "Debate sobre la prohibición de AfD: el primer ministro de NRW, Wüst, insta a un acuerdo",
       "uk": "Дебати щодо заборони AfD: Прем'єр-міністр Північного Рейн-Вестфалії Вюст закликає до угоди",
-      "de": "Debatte um AfD-Verbot: NRW-Ministerpräsident Wüst dringt auf Einigung",
-      "tr": "AfD yasağı tartışması: NRW Başbakanı Wüst anlaşma çağrısında bulundu",
+      "it": "Dibattito sul divieto dell'AfD: il primo ministro della NRW Wüst sollecita un accordo",
+      "pl": "Debata na temat zakazu AfD: Premier NRW Wüst nalega na porozumienie",
+      "es": "Debate sobre la prohibición de AfD: el primer ministro de NRW, Wüst, insta a un acuerdo",
+      "fr": "Débat sur l’interdiction de l’AfD : le Premier ministre de NRW, Wüst, appelle à un accord",
       "en": "Debate about AfD ban: NRW Prime Minister Wüst urges agreement",
-      "it": "Dibattito sul divieto dell'AfD: il primo ministro della NRW Wüst sollecita un accordo"
+      "ru": "Дебаты о запрете АдГ: премьер-министр СРВ Вюст призывает к соглашению",
+      "de": "Debatte um AfD-Verbot: NRW-Ministerpräsident Wüst dringt auf Einigung",
+      "tr": "AfD yasağı tartışması: NRW Başbakanı Wüst anlaşma çağrısında bulundu"
     },
     "date": "2026-12-20",
     "excerpt": {
-      "pl": "Rada Federalna wzywa do utworzenia grupy roboczej na szczeblu stanu federalnego w celu zbadania możliwości wprowadzenia procedury zakazu. Federalny Minister Spraw Wewnętrznych jest temu przeciwny. A teraz? więcej...",
-      "ru": "Федеральный совет призывает создать рабочую группу федерального уровня для изучения варианта процедуры запрета. Федеральный министр внутренних дел выступает против этого. А сейчас? более...",
-      "fr": "Le Conseil fédéral demande qu'un groupe de travail fédéral-Länder étudie la possibilité d'une procédure d'interdiction. Le ministre fédéral de l'Intérieur s'y oppose. Et maintenant ? plus...",
-      "es": "El Consejo Federal convoca a un grupo de trabajo federal-regional para explorar la posibilidad de un procedimiento de prohibición. El Ministro Federal del Interior se opone a esto. ¿Y ahora? más...",
       "uk": "Федеральна рада закликає створити федеральну робочу групу для вивчення варіанту процедури заборони. Федеральний міністр внутрішніх справ виступає проти цього. А зараз? більше...",
-      "de": "Der Bundesrat fordert eine Bund-Länder-Arbeitsgruppe, um die Option eines Verbotsverfahrens auszuloten. Der Bundesinnenminister hält dagegen. Und nun? mehr...",
-      "tr": "Federal Konsey, yasaklama prosedürü seçeneğinin araştırılması için federal eyaletten oluşan bir çalışma grubu kurulması çağrısında bulunuyor. Federal İçişleri Bakanı buna karşı çıkıyor. Peki şimdi? Daha...",
+      "it": "Il Consiglio federale chiede che un gruppo di lavoro federale esplori la possibilità di una procedura di divieto. Il ministro federale degli Interni si oppone. E adesso? Di più...",
+      "pl": "Rada Federalna wzywa do utworzenia grupy roboczej na szczeblu stanu federalnego w celu zbadania możliwości wprowadzenia procedury zakazu. Federalny Minister Spraw Wewnętrznych jest temu przeciwny. A teraz? więcej...",
+      "es": "El Consejo Federal convoca a un grupo de trabajo federal-regional para explorar la posibilidad de un procedimiento de prohibición. El Ministro Federal del Interior se opone a esto. ¿Y ahora? más...",
+      "fr": "Le Conseil fédéral demande qu'un groupe de travail fédéral-Länder étudie la possibilité d'une procédure d'interdiction. Le ministre fédéral de l'Intérieur s'y oppose. Et maintenant ? plus...",
       "en": "The Federal Council is calling for a federal-state working group to explore the option of a ban procedure. The Federal Minister of the Interior opposes this. And now? more...",
-      "it": "Il Consiglio federale chiede che un gruppo di lavoro federale esplori la possibilità di una procedura di divieto. Il ministro federale degli Interni si oppone. E adesso? Di più..."
+      "ru": "Федеральный совет призывает создать рабочую группу федерального уровня для изучения варианта процедуры запрета. Федеральный министр внутренних дел выступает против этого. А сейчас? более...",
+      "de": "Der Bundesrat fordert eine Bund-Länder-Arbeitsgruppe, um die Option eines Verbotsverfahrens auszuloten. Der Bundesinnenminister hält dagegen. Und nun? mehr...",
+      "tr": "Federal Konsey, yasaklama prosedürü seçeneğinin araştırılması için federal eyaletten oluşan bir çalışma grubu kurulması çağrısında bulunuyor. Federal İçişleri Bakanı buna karşı çıkıyor. Peki şimdi? Daha..."
     },
     "sources": [
       {
@@ -636,27 +644,27 @@
   },
   {
     "title": {
-      "pl": "AfD a życie Żydów: między obietnicami ochrony a „kultem winy”",
-      "ru": "АдГ и еврейская жизнь: между обещаниями защиты и «культом вины»",
-      "fr": "AfD et vie juive : entre promesses de protection et « culte de la culpabilité »",
-      "es": "AfD y la vida judía: entre promesas de protección y “culto a la culpa”",
       "uk": "AfD і єврейське життя: між обіцянками захисту та «культом провини»",
-      "de": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
-      "tr": "AfD ve Yahudi yaşamı: Koruma vaatleri ile “suçluluk kültü” arasında",
+      "it": "AfD e vita ebraica: tra promesse di protezione e “culto della colpa”",
+      "pl": "AfD a życie Żydów: między obietnicami ochrony a „kultem winy”",
+      "es": "AfD y la vida judía: entre promesas de protección y “culto a la culpa”",
+      "fr": "AfD et vie juive : entre promesses de protection et « culte de la culpabilité »",
       "en": "AfD and Jewish life: Between promises of protection and “cult of guilt”",
-      "it": "AfD e vita ebraica: tra promesse di protezione e “culto della colpa”"
+      "ru": "АдГ и еврейская жизнь: между обещаниями защиты и «культом вины»",
+      "de": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+      "tr": "AfD ve Yahudi yaşamı: Koruma vaatleri ile “suçluluk kültü” arasında"
     },
     "date": "2026-12-20",
     "excerpt": {
-      "pl": "Kampanie AfD na rzecz ochrony życia Żydów w Niemczech. Czy partia oskarżana o prawicowy ekstremizm i retorykę antysemicką może stać się „siłą ochronną” dla Żydów…",
-      "ru": "АдГ выступает за защиту еврейской жизни в Германии. Может ли партия, которую обвиняют в правом экстремизме и антисемитской риторике, стать «защитной силой» для евреев...",
-      "fr": "L'AfD fait campagne pour protéger la vie juive en Allemagne. Un parti accusé d’extrémisme de droite et de rhétorique antisémite peut-il devenir une « puissance protectrice » pour les Juifs…",
-      "es": "La AfD hace campaña para proteger la vida judía en Alemania. ¿Puede un partido acusado de extremismo de derecha y retórica antisemita convertirse en un \"poder protector\" para los judíos...",
       "uk": "AfD виступає за захист життя євреїв у Німеччині. Чи може партія, яку звинувачують у правому екстремізмі та антисемітській риториці, стати «захисною силою» для євреїв...",
-      "de": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden ...",
-      "tr": "AfD, Almanya'daki Yahudi yaşamını korumaya yönelik kampanyalar yürütüyor. Aşırı sağcılıkla ve Yahudi aleyhtarı söylemleriyle suçlanan bir parti, Yahudiler için \"koruyucu bir güç\" haline gelebilir mi?",
+      "it": "Le campagne dell’AfD per proteggere la vita ebraica in Germania. Può un partito accusato di estremismo di destra e di retorica antisemita diventare una \"potenza protettiva\" per gli ebrei...",
+      "pl": "Kampanie AfD na rzecz ochrony życia Żydów w Niemczech. Czy partia oskarżana o prawicowy ekstremizm i retorykę antysemicką może stać się „siłą ochronną” dla Żydów…",
+      "es": "La AfD hace campaña para proteger la vida judía en Alemania. ¿Puede un partido acusado de extremismo de derecha y retórica antisemita convertirse en un \"poder protector\" para los judíos...",
+      "fr": "L'AfD fait campagne pour protéger la vie juive en Allemagne. Un parti accusé d’extrémisme de droite et de rhétorique antisémite peut-il devenir une « puissance protectrice » pour les Juifs…",
       "en": "The AfD campaigns to protect Jewish life in Germany. Can a party that is accused of right-wing extremism and anti-Semitic rhetoric become a \"protective power\" for Jews...",
-      "it": "Le campagne dell’AfD per proteggere la vita ebraica in Germania. Può un partito accusato di estremismo di destra e di retorica antisemita diventare una \"potenza protettiva\" per gli ebrei..."
+      "ru": "АдГ выступает за защиту еврейской жизни в Германии. Может ли партия, которую обвиняют в правом экстремизме и антисемитской риторике, стать «защитной силой» для евреев...",
+      "de": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden ...",
+      "tr": "AfD, Almanya'daki Yahudi yaşamını korumaya yönelik kampanyalar yürütüyor. Aşırı sağcılıkla ve Yahudi aleyhtarı söylemleriyle suçlanan bir parti, Yahudiler için \"koruyucu bir güç\" haline gelebilir mi?"
     },
     "sources": [
       {
@@ -702,27 +710,27 @@
   },
   {
     "title": {
-      "pl": "Dyskusja o zakazie AfD: Naprawdę świetny pomysł!",
-      "ru": "Дискуссия о запрете АдГ: действительно отличная идея!",
-      "fr": "Discussion sur l’interdiction de l’AfD : une très bonne idée !",
-      "es": "Debate sobre la prohibición de AfD: ¡una idea realmente genial!",
       "uk": "Дискусія про заборону AfD: справді чудова ідея!",
-      "de": "Diskussion über AfD-Verbot: Eine wirklich ganz famose Idee!",
-      "tr": "AfD yasağıyla ilgili tartışma: Gerçekten harika bir fikir!",
+      "it": "Discussione sul divieto dell'AfD: davvero un'ottima idea!",
+      "pl": "Dyskusja o zakazie AfD: Naprawdę świetny pomysł!",
+      "es": "Debate sobre la prohibición de AfD: ¡una idea realmente genial!",
+      "fr": "Discussion sur l’interdiction de l’AfD : une très bonne idée !",
       "en": "Discussion about the AfD ban: A really great idea!",
-      "it": "Discussione sul divieto dell'AfD: davvero un'ottima idea!"
+      "ru": "Дискуссия о запрете АдГ: действительно отличная идея!",
+      "de": "Diskussion über AfD-Verbot: Eine wirklich ganz famose Idee!",
+      "tr": "AfD yasağıyla ilgili tartışma: Gerçekten harika bir fikir!"
     },
     "date": "2026-12-20",
     "excerpt": {
-      "pl": "Alexander Dobrindt (CSU) nie chce zwoływać grupy roboczej ds. zakazu AfD. Prawicowy ekstremizm jest z definicji niezgodny z konstytucją. więcej...",
-      "ru": "Александр Добриндт (ХСС) не хочет созывать рабочую группу по запрету АдГ. Правый экстремизм по определению неконституционен. более...",
-      "fr": "Alexander Dobrindt (CSU) ne souhaite pas convoquer le groupe de travail sur l'interdiction de l'AfD. L’extrémisme de droite est, par définition, anticonstitutionnel. plus...",
-      "es": "Alexander Dobrindt (CSU) no quiere convocar el grupo de trabajo sobre la prohibición de AfD. El extremismo de derecha es, por definición, inconstitucional. más...",
       "uk": "Олександр Добріндт (ХСС) не хоче скликати робочу групу щодо заборони AfD. Правий екстремізм за визначенням є неконституційним. більше...",
-      "de": "Alexander Dobrindt (CSU) will die Arbeitsgruppe zum AfD-Verbot nicht einberufen. Dabei ist rechtsextrem schon per Definition verfassungsfeindlich. mehr...",
-      "tr": "Alexander Dobrindt (CSU), AfD yasağına ilişkin çalışma grubunu toplamak istemiyor. Sağcı aşırılık, tanımı gereği anayasaya aykırıdır. Daha...",
+      "it": "Alexander Dobrindt (CSU) non vuole convocare il gruppo di lavoro sul divieto dell'AfD. L’estremismo di destra è, per definizione, incostituzionale. Di più...",
+      "pl": "Alexander Dobrindt (CSU) nie chce zwoływać grupy roboczej ds. zakazu AfD. Prawicowy ekstremizm jest z definicji niezgodny z konstytucją. więcej...",
+      "es": "Alexander Dobrindt (CSU) no quiere convocar el grupo de trabajo sobre la prohibición de AfD. El extremismo de derecha es, por definición, inconstitucional. más...",
+      "fr": "Alexander Dobrindt (CSU) ne souhaite pas convoquer le groupe de travail sur l'interdiction de l'AfD. L’extrémisme de droite est, par définition, anticonstitutionnel. plus...",
       "en": "Alexander Dobrindt (CSU) does not want to convene the working group on the AfD ban. Right-wing extremism is, by definition, unconstitutional. more...",
-      "it": "Alexander Dobrindt (CSU) non vuole convocare il gruppo di lavoro sul divieto dell'AfD. L’estremismo di destra è, per definizione, incostituzionale. Di più..."
+      "ru": "Александр Добриндт (ХСС) не хочет созывать рабочую группу по запрету АдГ. Правый экстремизм по определению неконституционен. более...",
+      "de": "Alexander Dobrindt (CSU) will die Arbeitsgruppe zum AfD-Verbot nicht einberufen. Dabei ist rechtsextrem schon per Definition verfassungsfeindlich. mehr...",
+      "tr": "Alexander Dobrindt (CSU), AfD yasağına ilişkin çalışma grubunu toplamak istemiyor. Sağcı aşırılık, tanımı gereği anayasaya aykırıdır. Daha..."
     },
     "sources": [
       {
@@ -1449,27 +1457,27 @@
   },
   {
     "title": {
-      "pl": "Antykonstytucyjne stanowisko Sellnera staje się problemem dla AfD w Magdeburgu",
-      "ru": "Антиконституционная позиция Селлнера становится проблемой для АдГ в Магдебурге",
-      "fr": "La position anticonstitutionnelle de Sellner devient un problème pour l'AfD à Magdebourg",
-      "es": "La postura anticonstitucional de Sellner se convierte en un problema para el AfD en Magdeburgo",
       "uk": "Антиконституційна позиція Зельнера стає проблемою для AfD у Магдебурзі",
-      "de": "Sellners Verfassungsfeindlichkeit wird für die AfD in Magdeburg zum Problem",
-      "tr": "Sellner'ın anayasa karşıtı tutumu Magdeburg'da AfD için sorun haline geliyor",
+      "it": "La posizione anticostituzionale di Sellner sta diventando un problema per l'AfD a Magdeburgo",
+      "pl": "Antykonstytucyjne stanowisko Sellnera staje się problemem dla AfD w Magdeburgu",
+      "es": "La postura anticonstitucional de Sellner se convierte en un problema para el AfD en Magdeburgo",
+      "fr": "La position anticonstitutionnelle de Sellner devient un problème pour l'AfD à Magdebourg",
       "en": "Sellner's anti-constitutional stance is becoming a problem for the AfD in Magdeburg",
-      "it": "La posizione anticostituzionale di Sellner sta diventando un problema per l'AfD a Magdeburgo"
+      "ru": "Антиконституционная позиция Селлнера становится проблемой для АдГ в Магдебурге",
+      "de": "Sellners Verfassungsfeindlichkeit wird für die AfD in Magdeburg zum Problem",
+      "tr": "Sellner'ın anayasa karşıtı tutumu Magdeburg'da AfD için sorun haline geliyor"
     },
     "date": "2026-12-17",
     "excerpt": {
-      "pl": "Martin Sellner wchodzi w grę jako doradca ds. „reemigracji” pierwszego rządu AfD w Saksonii-Anhalt. Siegmund nie pozostawia żadnych wątpliwości, ale nowa decyzja sądu...",
-      "ru": "Мартин Зельнер вступает в игру в качестве советника по «ремиграции» первого правительства АдГ в Саксонии-Анхальт. Зигмунд оставляет свои варианты открытыми, но новое решение суда...",
-      "fr": "Martin Sellner entre en jeu en tant que conseiller « remigration » pour le premier gouvernement AfD en Saxe-Anhalt. Siegmund garde ses options ouvertes, mais une nouvelle décision de justice...",
-      "es": "Martin Sellner entra en juego como asesor de “remigración” para el primer gobierno de AfD en Sajonia-Anhalt. Siegmund mantiene abiertas sus opciones, pero una nueva decisión judicial...",
       "uk": "Мартін Зельнер виступає в якості радника з «реміграції» першого уряду AfD в Саксонії-Ангальт. Зігмунд тримає свої варіанти відкритими, але нове рішення суду...",
-      "de": "Martin Sellner bringt sich als „Remigrations“-Berater für die erste AfD-Regierung in Sachsen-Anhalt ins Spiel. Siegmund hält sich alle Optionen offen, doch ein neuer Gerichtsbes...",
-      "tr": "Martin Sellner, Saksonya-Anhalt'taki ilk AfD hükümetinin “göç” danışmanı olarak devreye giriyor. Siegmund seçeneklerini açık tutuyor ama yeni bir mahkeme kararı...",
+      "it": "Martin Sellner entra in gioco come consigliere per la “remigrazione” del primo governo AfD in Sassonia-Anhalt. Siegmund mantiene aperte le sue opzioni, ma una nuova decisione del tribunale...",
+      "pl": "Martin Sellner wchodzi w grę jako doradca ds. „reemigracji” pierwszego rządu AfD w Saksonii-Anhalt. Siegmund nie pozostawia żadnych wątpliwości, ale nowa decyzja sądu...",
+      "es": "Martin Sellner entra en juego como asesor de “remigración” para el primer gobierno de AfD en Sajonia-Anhalt. Siegmund mantiene abiertas sus opciones, pero una nueva decisión judicial...",
+      "fr": "Martin Sellner entre en jeu en tant que conseiller « remigration » pour le premier gouvernement AfD en Saxe-Anhalt. Siegmund garde ses options ouvertes, mais une nouvelle décision de justice...",
       "en": "Martin Sellner comes into play as a “remigration” advisor for the first AfD government in Saxony-Anhalt. Siegmund is keeping his options open, but a new court decision...",
-      "it": "Martin Sellner entra in gioco come consigliere per la “remigrazione” del primo governo AfD in Sassonia-Anhalt. Siegmund mantiene aperte le sue opzioni, ma una nuova decisione del tribunale..."
+      "ru": "Мартин Зельнер вступает в игру в качестве советника по «ремиграции» первого правительства АдГ в Саксонии-Анхальт. Зигмунд оставляет свои варианты открытыми, но новое решение суда...",
+      "de": "Martin Sellner bringt sich als „Remigrations“-Berater für die erste AfD-Regierung in Sachsen-Anhalt ins Spiel. Siegmund hält sich alle Optionen offen, doch ein neuer Gerichtsbes...",
+      "tr": "Martin Sellner, Saksonya-Anhalt'taki ilk AfD hükümetinin “göç” danışmanı olarak devreye giriyor. Siegmund seçeneklerini açık tutuyor ama yeni bir mahkeme kararı..."
     },
     "sources": [
       {
@@ -1768,27 +1776,27 @@
   },
   {
     "title": {
-      "pl": "„Remigracja” i ataki na demokrację: Urząd Ochrony Konstytucji na 682 stronach śledzi AfD",
-      "ru": "«Ремиграция» и нападки на демократию: Управление по защите конституции продолжает на 682 страницах критику АдГ",
-      "fr": "« Remigration » et attaques contre la démocratie : l’Office pour la protection de la Constitution donne suite sur 682 pages contre l’AfD",
-      "es": "“Remigración” y ataques a la democracia: la Oficina para la Protección de la Constitución sigue 682 páginas contra el AfD",
       "uk": "«Реміграція» та напади на демократію: Управління захисту конституції на 682 сторінках розглядає проти AfD",
-      "de": "„Remigration“ und Demokratie-Angriffe: Verfassungsschutz legt auf 682 Seiten gegen AfD nach",
-      "tr": "“Geri dönüş” ve demokrasiye saldırılar: Anayasayı Koruma Dairesi AfD'yi 682 sayfa takip ediyor",
+      "it": "“Remigrazione” e attacchi alla democrazia: l’Ufficio per la tutela della Costituzione fa seguito in 682 pagine contro l’AfD",
+      "pl": "„Remigracja” i ataki na demokrację: Urząd Ochrony Konstytucji na 682 stronach śledzi AfD",
+      "es": "“Remigración” y ataques a la democracia: la Oficina para la Protección de la Constitución sigue 682 páginas contra el AfD",
+      "fr": "« Remigration » et attaques contre la démocratie : l’Office pour la protection de la Constitution donne suite sur 682 pages contre l’AfD",
       "en": "“Remigration” and attacks on democracy: The Office for the Protection of the Constitution follows up on 682 pages against the AfD",
-      "it": "“Remigrazione” e attacchi alla democrazia: l’Ufficio per la tutela della Costituzione fa seguito in 682 pagine contro l’AfD"
+      "ru": "«Ремиграция» и нападки на демократию: Управление по защите конституции продолжает на 682 страницах критику АдГ",
+      "de": "„Remigration“ und Demokratie-Angriffe: Verfassungsschutz legt auf 682 Seiten gegen AfD nach",
+      "tr": "“Geri dönüş” ve demokrasiye saldırılar: Anayasayı Koruma Dairesi AfD'yi 682 sayfa takip ediyor"
     },
     "date": "2026-12-15",
     "excerpt": {
-      "pl": "Federalny Urząd Ochrony Konstytucji chce na setkach stron udowodnić przed sądem, że cała AfD jest zdecydowanie prawicowym ekstremistą. Nacisk położony jest na żądanie „remigracji...",
-      "ru": "Федеральное ведомство по защите конституции хочет на сотнях страниц доказать в суде, что вся АдГ определенно является правоэкстремистской. В центре внимания находится требование «ремиграции...",
-      "fr": "L'Office fédéral pour la protection de la Constitution veut prouver devant les tribunaux, sur des centaines de pages, que l'ensemble de l'AfD est définitivement d'extrême droite. L’accent est mis sur la demande de « remigration…",
-      "es": "La Oficina Federal para la Protección de la Constitución quiere demostrar ante los tribunales con cientos de páginas que todo el AfD es claramente de extrema derecha. La atención se centra en la demanda de “remigración...",
       "uk": "Федеральне відомство з охорони конституції хоче довести в суді на сотнях сторінок, що вся AfD безперечно є правими екстремістами. У центрі уваги вимога «реміграції...",
-      "de": "Auf hunderten Seiten will der Verfassungsschutz vor Gericht belegen, dass die gesamte AfD gesichert rechtsextremistisch ist. Im Mittelpunkt stehen die Forderung nach „Remigratio...",
-      "tr": "Federal Anayasayı Koruma Dairesi mahkemede yüzlerce sayfada AfD'nin tamamının kesinlikle aşırı sağcı olduğunu kanıtlamak istiyor. Odak noktası “göç” talebi…",
+      "it": "L'Ufficio federale per la protezione della Costituzione vuole dimostrare in tribunale con centinaia di pagine che l'intera AfD è decisamente estremista di destra. Al centro dell’attenzione c’è la domanda di “remigrazione...",
+      "pl": "Federalny Urząd Ochrony Konstytucji chce na setkach stron udowodnić przed sądem, że cała AfD jest zdecydowanie prawicowym ekstremistą. Nacisk położony jest na żądanie „remigracji...",
+      "es": "La Oficina Federal para la Protección de la Constitución quiere demostrar ante los tribunales con cientos de páginas que todo el AfD es claramente de extrema derecha. La atención se centra en la demanda de “remigración...",
+      "fr": "L'Office fédéral pour la protection de la Constitution veut prouver devant les tribunaux, sur des centaines de pages, que l'ensemble de l'AfD est définitivement d'extrême droite. L’accent est mis sur la demande de « remigration…",
       "en": "The Federal Office for the Protection of the Constitution wants to prove in court on hundreds of pages that the entire AfD is definitely right-wing extremist. The focus is on the demand for “remigration...",
-      "it": "L'Ufficio federale per la protezione della Costituzione vuole dimostrare in tribunale con centinaia di pagine che l'intera AfD è decisamente estremista di destra. Al centro dell’attenzione c’è la domanda di “remigrazione..."
+      "ru": "Федеральное ведомство по защите конституции хочет на сотнях страниц доказать в суде, что вся АдГ определенно является правоэкстремистской. В центре внимания находится требование «ремиграции...",
+      "de": "Auf hunderten Seiten will der Verfassungsschutz vor Gericht belegen, dass die gesamte AfD gesichert rechtsextremistisch ist. Im Mittelpunkt stehen die Forderung nach „Remigratio...",
+      "tr": "Federal Anayasayı Koruma Dairesi mahkemede yüzlerce sayfada AfD'nin tamamının kesinlikle aşırı sağcı olduğunu kanıtlamak istiyor. Odak noktası “göç” talebi…"
     },
     "sources": [
       {
@@ -2714,27 +2722,27 @@
   },
   {
     "title": {
-      "pl": "Jeżeli to by je wzmocniło, dlaczego AfD stara się zapobiec zakazowi?",
-      "ru": "Если это укрепит их, почему АдГ пытается предотвратить запрет?",
-      "fr": "Si cela pouvait les renforcer, pourquoi l’AfD essaie-t-elle d’empêcher une interdiction ?",
-      "es": "Si esto los reforzaría, ¿por qué el AfD intenta impedir una prohibición?",
       "uk": "Якщо це посилить їх, чому AfD намагається запобігти забороні?",
-      "de": "Wenn es sie stärken würde, warum versucht die AfD dann, ein Verbot zu verhindern?",
-      "tr": "Eğer bu onları güçlendirecekse AfD neden yasağı engellemeye çalışıyor?",
+      "it": "Se ciò dovesse rafforzarli, perché l’AfD sta cercando di impedire un divieto?",
+      "pl": "Jeżeli to by je wzmocniło, dlaczego AfD stara się zapobiec zakazowi?",
+      "es": "Si esto los reforzaría, ¿por qué el AfD intenta impedir una prohibición?",
+      "fr": "Si cela pouvait les renforcer, pourquoi l’AfD essaie-t-elle d’empêcher une interdiction ?",
       "en": "If it would strengthen them, why is the AfD trying to prevent a ban?",
-      "it": "Se ciò dovesse rafforzarli, perché l’AfD sta cercando di impedire un divieto?"
+      "ru": "Если это укрепит их, почему АдГ пытается предотвратить запрет?",
+      "de": "Wenn es sie stärken würde, warum versucht die AfD dann, ein Verbot zu verhindern?",
+      "tr": "Eğer bu onları güçlendirecekse AfD neden yasağı engellemeye çalışıyor?"
     },
     "date": "2026-12-11",
     "excerpt": {
-      "pl": "Zakaz tylko wzmocni AfD – powtarza się raz po raz, jakby to było oczywiste. Dziwne tylko, że sama AfD zdaje się w to nie wierzyć…",
-      "ru": "Запрет только усилит АдГ, говорится снова и снова, как если бы это было данностью. Просто странно, что сама АдГ, кажется, не верит в это...",
-      "fr": "Une interdiction ne ferait que renforcer l’AfD, répète-t-on sans cesse, comme si c’était une évidence. Il est tout simplement étrange que l'AfD elle-même ne semble pas y croire...",
-      "es": "Una prohibición sólo fortalecería al AfD, se dice una y otra vez, como si fuera un hecho. Es simplemente extraño que la propia AfD no parezca creerlo...",
       "uk": "Заборона тільки зміцнить AfD, повторюється знову і знову, ніби це даність. Просто дивно, що сама AfD не вірить у це...",
-      "de": "Ein Verbotsverfahren würde die AfD doch nur stärken, heißt es immer wieder, als ob das eine Selbstverständlichkeit sei. Seltsam nur, dass die AfD selbst das offenbar nicht glaub...",
-      "tr": "Bir yasağın sadece AfD'yi güçlendireceği sanki kesinmiş gibi tekrar tekrar söyleniyor. AfD'nin kendisinin buna inanmaması çok tuhaf...",
+      "it": "Un divieto non farebbe altro che rafforzare l’AfD, si ripete, come se fosse un dato di fatto. È strano che l'AfD stessa non sembri credere che...",
+      "pl": "Zakaz tylko wzmocni AfD – powtarza się raz po raz, jakby to było oczywiste. Dziwne tylko, że sama AfD zdaje się w to nie wierzyć…",
+      "es": "Una prohibición sólo fortalecería al AfD, se dice una y otra vez, como si fuera un hecho. Es simplemente extraño que la propia AfD no parezca creerlo...",
+      "fr": "Une interdiction ne ferait que renforcer l’AfD, répète-t-on sans cesse, comme si c’était une évidence. Il est tout simplement étrange que l'AfD elle-même ne semble pas y croire...",
       "en": "A ban would only strengthen the AfD, it is said again and again, as if it were a given. It's just strange that the AfD itself doesn't seem to believe that...",
-      "it": "Un divieto non farebbe altro che rafforzare l’AfD, si ripete, come se fosse un dato di fatto. È strano che l'AfD stessa non sembri credere che..."
+      "ru": "Запрет только усилит АдГ, говорится снова и снова, как если бы это было данностью. Просто странно, что сама АдГ, кажется, не верит в это...",
+      "de": "Ein Verbotsverfahren würde die AfD doch nur stärken, heißt es immer wieder, als ob das eine Selbstverständlichkeit sei. Seltsam nur, dass die AfD selbst das offenbar nicht glaub...",
+      "tr": "Bir yasağın sadece AfD'yi güçlendireceği sanki kesinmiş gibi tekrar tekrar söyleniyor. AfD'nin kendisinin buna inanmaması çok tuhaf..."
     },
     "sources": [
       {
@@ -3913,27 +3921,27 @@
   },
   {
     "title": {
-      "pl": "Co dla AfD oznaczałby zakaz Ruchu Identytarnego?",
-      "ru": "Что запрет Идентитарного движения будет означать для АдГ",
-      "fr": "Ce que signifierait une interdiction du mouvement identitaire pour l’AfD",
-      "es": "Lo que significaría para AfD una prohibición del Movimiento Identitario",
       "uk": "Що означала б для AfD заборона Ідентифікаційного руху",
-      "de": "Was ein Verbot der Identitären Bewegung für die AfD bedeuten würde",
-      "tr": "Kimlikçi Hareketin yasaklanması AfD için ne anlama gelir?",
+      "it": "Cosa significherebbe per l’AfD la messa al bando del Movimento Identitario",
+      "pl": "Co dla AfD oznaczałby zakaz Ruchu Identytarnego?",
+      "es": "Lo que significaría para AfD una prohibición del Movimiento Identitario",
+      "fr": "Ce que signifierait une interdiction du mouvement identitaire pour l’AfD",
       "en": "What a ban on the Identitarian Movement would mean for the AfD",
-      "it": "Cosa significherebbe per l’AfD la messa al bando del Movimento Identitario"
+      "ru": "Что запрет Идентитарного движения будет означать для АдГ",
+      "de": "Was ein Verbot der Identitären Bewegung für die AfD bedeuten würde",
+      "tr": "Kimlikçi Hareketin yasaklanması AfD için ne anlama gelir?"
     },
     "date": "2026-12-02",
     "excerpt": {
-      "pl": "Przed wyborami na premiera w Saksonii-Anhalt ponownie dyskutuje się o zakazie ruchu tożsamościowego. Czego by to wymagało, gdyby się udało i co by to dało...",
-      "ru": "Перед выборами премьер-министра в Саксонии-Анхальт снова обсуждается запрет Идентитарного движения. Что бы это сделало, если бы оно было успешным, и что бы это дало...",
-      "fr": "Avant les élections présidentielles en Saxe-Anhalt, une interdiction du mouvement identitaire est à nouveau discutée. Que faudrait-il si cela réussissait, et à quoi cela servirait-il...",
-      "es": "Antes de las elecciones a primer ministro en Sajonia-Anhalt, se vuelve a discutir la prohibición del movimiento identitario. ¿Qué se necesitaría si tuviera éxito y para qué serviría...?",
       "uk": "Перед виборами прем'єр-міністра в землі Саксонія-Ангальт знову обговорюють заборону Ідентифікаційного руху. Що було б потрібно, якби це було успішно, і що б це дало для...",
-      "de": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt wird erneut über ein Verbot der Identitären Bewegung diskutiert. Was bräuchte es dafür, hätte es Erfolg, und was würde es für d...",
-      "tr": "Saksonya-Anhalt'ta başbakanlık seçimi öncesinde Kimlikçi Hareket'in yasaklanması yeniden tartışılıyor. Başarılı olsaydı ne olurdu ve ne işe yarardı?",
+      "it": "Prima delle elezioni del primo ministro in Sassonia-Anhalt si discute nuovamente del divieto del movimento identitario. Cosa sarebbe necessario se avesse successo e cosa farebbe per...",
+      "pl": "Przed wyborami na premiera w Saksonii-Anhalt ponownie dyskutuje się o zakazie ruchu tożsamościowego. Czego by to wymagało, gdyby się udało i co by to dało...",
+      "es": "Antes de las elecciones a primer ministro en Sajonia-Anhalt, se vuelve a discutir la prohibición del movimiento identitario. ¿Qué se necesitaría si tuviera éxito y para qué serviría...?",
+      "fr": "Avant les élections présidentielles en Saxe-Anhalt, une interdiction du mouvement identitaire est à nouveau discutée. Que faudrait-il si cela réussissait, et à quoi cela servirait-il...",
       "en": "Before the prime ministerial election in Saxony-Anhalt, a ban on the Identitarian Movement is being discussed again. What would it take if it were successful, and what would it do for...",
-      "it": "Prima delle elezioni del primo ministro in Sassonia-Anhalt si discute nuovamente del divieto del movimento identitario. Cosa sarebbe necessario se avesse successo e cosa farebbe per..."
+      "ru": "Перед выборами премьер-министра в Саксонии-Анхальт снова обсуждается запрет Идентитарного движения. Что бы это сделало, если бы оно было успешным, и что бы это дало...",
+      "de": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt wird erneut über ein Verbot der Identitären Bewegung diskutiert. Was bräuchte es dafür, hätte es Erfolg, und was würde es für d...",
+      "tr": "Saksonya-Anhalt'ta başbakanlık seçimi öncesinde Kimlikçi Hareket'in yasaklanması yeniden tartışılıyor. Başarılı olsaydı ne olurdu ve ne işe yarardı?"
     },
     "sources": [
       {
@@ -4111,27 +4119,27 @@
   },
   {
     "title": {
-      "pl": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
-      "ru": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
-      "fr": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
-      "es": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
       "uk": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
-      "de": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
-      "tr": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
+      "it": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
+      "pl": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
+      "es": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
+      "fr": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
       "en": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
-      "it": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse"
+      "ru": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
+      "de": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse",
+      "tr": "„Remigration“, Parteiausschluss, Listenstreit: Die NRW-AfD ringt um ihre Machtverhältnisse"
     },
     "date": "2026-11-23",
     "excerpt": {
-      "pl": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
-      "ru": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
-      "fr": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
-      "es": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
       "uk": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
-      "de": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
-      "tr": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
+      "it": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
+      "pl": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
+      "es": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
+      "fr": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
       "en": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
-      "it": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte..."
+      "ru": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
+      "de": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte...",
+      "tr": "Wie weit soll die AfD nach rechts rücken – und wer bestimmt den Kurs? In Nordrhein-Westfalen verschärft sich der Machtkampf zwischen koalitionsorientierten und völkischen Kräfte..."
     },
     "sources": [
       {
@@ -4282,27 +4290,27 @@
   },
   {
     "title": {
-      "pl": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
-      "ru": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
-      "fr": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
-      "es": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
       "uk": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
-      "de": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
-      "tr": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
+      "it": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
+      "pl": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
+      "es": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
+      "fr": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
       "en": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
-      "it": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten"
+      "ru": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
+      "de": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten",
+      "tr": "Überblick: Was die geleakten AfD-Mails über Spenden, Rechtsextreme und interne Machtkämpfe verraten"
     },
     "date": "2026-11-17",
     "excerpt": {
-      "pl": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
-      "ru": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
-      "fr": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
-      "es": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
       "uk": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
-      "de": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
-      "tr": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
+      "it": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
+      "pl": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
+      "es": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
+      "fr": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
       "en": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
-      "it": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu..."
+      "ru": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
+      "de": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu...",
+      "tr": "Hunderttausende geleakte E-Mails und Dokumente geben Einblick in das Innenleben der AfD: neue Fragen zu Alice Weidels Spendenaffäre, Strategien im Umgang mit dem Verfassungsschu..."
     },
     "sources": [
       {
@@ -4379,27 +4387,27 @@
   },
   {
     "title": {
-      "pl": "Spór o „remigrację” po raz kolejny dzieli AfD",
-      "ru": "Спор о «ремиграции» снова разделяет АдГ",
-      "fr": "Le débat sur la « remigration » divise à nouveau l’AfD",
-      "es": "La disputa sobre la “remigración” divide al AfD – una vez más",
       "uk": "Суперечка щодо «реміграції» знову розколює AfD",
-      "de": "Der Streit um „Remigration“ spaltet die AfD – mal wieder",
-      "tr": "“Geri dönüş” konusundaki anlaşmazlık AfD'yi bir kez daha bölüyor",
+      "it": "La disputa sulla “remigrazione” divide ancora una volta l’AfD",
+      "pl": "Spór o „remigrację” po raz kolejny dzieli AfD",
+      "es": "La disputa sobre la “remigración” divide al AfD – una vez más",
+      "fr": "Le débat sur la « remigration » divise à nouveau l’AfD",
       "en": "The dispute over “remigration” is dividing the AfD – once again",
-      "it": "La disputa sulla “remigrazione” divide ancora una volta l’AfD"
+      "ru": "Спор о «ремиграции» снова разделяет АдГ",
+      "de": "Der Streit um „Remigration“ spaltet die AfD – mal wieder",
+      "tr": "“Geri dönüş” konusundaki anlaşmazlık AfD'yi bir kez daha bölüyor"
     },
     "date": "2026-11-13",
     "excerpt": {
-      "pl": "„Reemigracja jest ludzka”: Tym zdaniem poseł AfD do Bundestagu popiera koncepcję prawicowego ekstremisty Martina Sellnera – wbrew bardziej umiarkowanym głosom…",
-      "ru": "«Ремиграция — это человечно»: этим предложением член Бундестага от АдГ поддерживает концепцию правого экстремиста Мартина Зельнера – и вопреки более умеренным голосам...",
-      "fr": "« La remigration est humaine » : Avec cette phrase, un député de l'AfD au Bundestag soutient le concept de l'extrémiste de droite Martin Sellner – et contre les voix les plus modérées...",
-      "es": "“La remigración es humana”: con esta frase un miembro del Bundestag de AfD apoya el concepto del extremista de derecha Martin Sellner – y contra las voces más moderadas...",
       "uk": "«Реміграція — це людина»: цим реченням член Бундестагу від AfD підтримує концепцію правого екстреміста Мартіна Зельнера — і проти більш поміркованих голосів...",
-      "de": "„Remigration ist menschlich“: Mit diesem Satz stellt sich ein AfD-Bundestagsabgeordneter hinter das Konzept des Rechtsextremisten Martin Sellner– und gegen die moderateren Stimm...",
-      "tr": "“Geri dönüş insandır”: Bundestag'ın bir AfD üyesi, bu cümlesiyle aşırı sağcı Martin Sellner'ın konseptini destekliyor ve daha ılımlı seslere karşı çıkıyor...",
+      "it": "“La migrazione è umana”: con questa frase un deputato AfD del Bundestag sostiene il concetto dell’estremista di destra Martin Sellner – e contro le voci più moderate...",
+      "pl": "„Reemigracja jest ludzka”: Tym zdaniem poseł AfD do Bundestagu popiera koncepcję prawicowego ekstremisty Martina Sellnera – wbrew bardziej umiarkowanym głosom…",
+      "es": "“La remigración es humana”: con esta frase un miembro del Bundestag de AfD apoya el concepto del extremista de derecha Martin Sellner – y contra las voces más moderadas...",
+      "fr": "« La remigration est humaine » : Avec cette phrase, un député de l'AfD au Bundestag soutient le concept de l'extrémiste de droite Martin Sellner – et contre les voix les plus modérées...",
       "en": "“Remigration is human”: With this sentence, an AfD member of the Bundestag supports the concept of the right-wing extremist Martin Sellner – and against the more moderate voices...",
-      "it": "“La migrazione è umana”: con questa frase un deputato AfD del Bundestag sostiene il concetto dell’estremista di destra Martin Sellner – e contro le voci più moderate..."
+      "ru": "«Ремиграция — это человечно»: этим предложением член Бундестага от АдГ поддерживает концепцию правого экстремиста Мартина Зельнера – и вопреки более умеренным голосам...",
+      "de": "„Remigration ist menschlich“: Mit diesem Satz stellt sich ein AfD-Bundestagsabgeordneter hinter das Konzept des Rechtsextremisten Martin Sellner– und gegen die moderateren Stimm...",
+      "tr": "“Geri dönüş insandır”: Bundestag'ın bir AfD üyesi, bu cümlesiyle aşırı sağcı Martin Sellner'ın konseptini destekliyor ve daha ılımlı seslere karşı çıkıyor..."
     },
     "sources": [
       {
@@ -4873,27 +4881,27 @@
   },
   {
     "title": {
-      "pl": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
-      "ru": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
-      "fr": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
-      "es": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
       "uk": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
-      "de": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
-      "tr": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
+      "it": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
+      "pl": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
+      "es": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
+      "fr": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
       "en": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
-      "it": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”"
+      "ru": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
+      "de": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”",
+      "tr": "Die Identitäre Bewegung fordert von der AfD Anerkennung und „Dank”"
     },
     "date": "2026-11-02",
     "excerpt": {
-      "pl": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
-      "ru": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
-      "fr": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
-      "es": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
       "uk": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
-      "de": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
-      "tr": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
+      "it": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
+      "pl": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
+      "es": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
+      "fr": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
       "en": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
-      "it": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot ."
+      "ru": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
+      "de": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot .",
+      "tr": "Auf X streitet sich das völkische Lager in und außerhalb der AfD über den Umgang mit der IB. Der Grund: Offenbar wünschen sich einige AfD-Abgeordnete ein Verbot ."
     },
     "sources": [
       {
